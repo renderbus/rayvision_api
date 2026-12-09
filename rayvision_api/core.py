@@ -15,6 +15,7 @@ from rayvision_api.operators import TagOperator
 from rayvision_api.operators import TaskOperator
 from rayvision_api.operators import TransmitOperator
 from rayvision_api.operators import UserOperator
+from rayvision_api.operators import BillOperator
 from rayvision_api.task.check import RayvisionCheck
 from rayvision_log import init_logger
 
@@ -88,6 +89,7 @@ class RayvisionAPI(object):
         self.tag = TagOperator(self._connect)
         self.env = RenderEnvOperator(self._connect)
         self.transmit = TransmitOperator(self._connect)
+        self.bill = BillOperator(self._connect)
 
         try:
             self._login()

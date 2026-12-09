@@ -56,6 +56,11 @@ class ApiUrl(str, Enum):
     loginRecord = '/api/render/handle/operate/sdk/loginRecord'
     getPackNode = '/api/render/submit/getUserPackNodeInfo'
     editTaskHardwareConfig = '/api/render/handle/editTaskHardwareConfig'
+    getUserBillDetails = '/api/render/handle/bill/getUserBillDetails'
+    getUserBillTotalConsume = '/api/render/handle/bill/getUserBillTotalConsume'
+    loadingProjectName = '/api/render/handle/project/loadingProjectName'
+    loadingUserName = '/api/render/handle/loadingUserName'
+    getPlatformStatus = '/api/render/handle/getPlatformStatus'
 
     def __format__(self, format_spec):
         return str.__format__(str(self._value_), format_spec)

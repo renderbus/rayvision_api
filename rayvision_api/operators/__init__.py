@@ -6,6 +6,7 @@ from rayvision_api.operators.tag import TagOperator
 from rayvision_api.operators.task import TaskOperator
 from rayvision_api.operators.user import UserOperator
 from rayvision_api.operators.transmit import TransmitOperator
+from rayvision_api.operators.bill import BillOperator
 
 # All public api.
 __all__ = (
@@ -14,5 +15,6 @@ __all__ = (
     'TagOperator',
     'TaskOperator',
     'UserOperator',
-    'TransmitOperator'
+    'TransmitOperator',
+    'BillOperator'
 )

@@ -1,0 +1,33 @@
+startTime:
+  type: integer
+  required: True
+endTime:
+  type: integer
+  required: True
+userId:
+  type: integer
+  required: False
+platform:
+  type: integer
+  required: False
+projectId:
+  type: integer
+  required: False
+projectName:
+  type: string
+  required: False
+submitUserName:
+  type: string
+  required: False
+userName:
+  type: string
+  required: False
+company:
+  type: string
+  required: False
+taskIds:
+  type: list
+  schema: {
+    type: integer
+  }
+  required: False
